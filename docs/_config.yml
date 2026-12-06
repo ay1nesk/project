@@ -1,0 +1,8 @@
+title: HabitBot
+description: Документация для пользователей Telegram-бота для привычек
+lang: ru
+
+exclude:
+  - db-schema.png
+  - db-schema.puml
+  - hld.puml
